@@ -2,7 +2,7 @@
 layout: about
 title: home
 course_code: CS 4804
-course_name: <b></b>
+course_name: <b>Introduction to AI</b>
 permalink: /
 term: Spring 2027
 
