@@ -37,21 +37,14 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ai-spring-2027/gradescope/";
           },
-        },{id: "dropdown-cs-5624-in-person",
-              title: "CS 5624 (in person)",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "dropdown-cs-5624-online",
-              title: "CS 5624 (online)",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "nav-discord",
+        },{id: "nav-canvas",
+          title: "canvas",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ai-spring-2027/canvas/";
+          },
+        },{id: "nav-discord",
           title: "discord",
           description: "",
           section: "Navigation",
